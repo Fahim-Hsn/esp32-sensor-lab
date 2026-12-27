@@ -45,6 +45,7 @@ A comprehensive, open-source collection of beginner to advanced IoT projects, se
 | [`pH Sensor`](./pH%20Sensor) | Analog pH Meter & Turbidity Probe | Analog (ADC) | Liquid quality monitoring system measuring water acidity/alkalinity (pH) and optical turbidity. |
 | [`PN532-NFC`](./PN532-NFC) | PN532 NFC / RFID Module | I2C / SPI / HSU | Reads and writes 13.56 MHz RFID cards, keyfobs, and NFC-enabled mobile devices. |
 | [`gps-tracker`](./gps-tracker) | NEO-6M GPS Module | UART (Serial) | Fetches global positioning coordinates (Latitude, Longitude, Altitude, Speed, Satellites) and renders them live on 0.96" and 1.3" I2C OLED displays. |
+| [`aqua_mate`](./aqua_mate) | DS18B20, DHT11, pH, Turbidity, Water Level | 1-Wire / Digital / Analog (ADC) / SPI | Aquarium monitor and controller with an ILI9341 touch dashboard (LVGL), automatic heater control, and a manual pump switch. Built with PlatformIO. |
 
 ---
 
