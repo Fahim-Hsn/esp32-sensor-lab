@@ -55,5 +55,7 @@ SENSOR ---[1K]---+--- ESP PIN
 | [Smart_Traffic_Light](./Projects/Smart_Traffic_Light/) | Green light when a car is waiting |
 | [Reaction_Game](./Projects/Reaction_Game/) | Two players, fastest hand wins |
 | [Gas_Monitor](./Projects/Gas_Monitor/) | Gas value and alarm on your phone |
-| [Smart_Parking](./Projects/Smart_Parking/) | Free parking slots on OLED and phone |
+| [Smart_Parking](./Projects/Smart_Parking/) | Free parking slots on OLED and phone (needs the U8g2 library) |
 | [Smart_Dustbin](./Projects/Smart_Dustbin/) | How full the bin is, on your phone |
+| [Fire_Alert_Node](./Projects/Fire_Alert_Node/) | Fire alarm on your phone, with a Reset button |
+| [Water_Tank_Monitor](./Projects/Water_Tank_Monitor/) | Water level on your phone |

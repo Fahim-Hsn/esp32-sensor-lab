@@ -73,4 +73,4 @@ After 20 seconds the green LED turns on. Hold a tissue with a little hand saniti
 ## Not working?
 
 - **Always 0:** use the AO pin, not DO.
-- **Alarm never stops:** press the EN (reset) button in clean air.
+- **Alarm never stops:** press the reset button in clean air.

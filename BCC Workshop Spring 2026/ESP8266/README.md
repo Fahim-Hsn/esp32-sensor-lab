@@ -17,7 +17,7 @@ All codes for this board use the same pins:
 | Gas AO | A0 |
 | OLED SDA / SCL | D2 / D1 |
 
-**Visitor_Counter** uses D5 and D6 for its two IR sensors, because the OLED needs D1 and D2.
+In the OLED projects (**Visitor_Counter**, **Smart_Parking**) the IR sensors use D5, D6 and D7, because the OLED needs D1 and D2.
 
 - LED: `pin -> 1K resistor -> long leg`, `short leg -> GND`
 - Buzzer: long leg to the pin, short leg to GND
@@ -56,5 +56,8 @@ SENSOR ---[1K]---+--- ESP PIN
 | [Fire_Gas_Alarm](./Projects/Fire_Gas_Alarm/) | Different sounds for fire and gas |
 | [Smart_Traffic_Light](./Projects/Smart_Traffic_Light/) | Green light when a car is waiting |
 | [Reaction_Game](./Projects/Reaction_Game/) | Two players, fastest hand wins |
+| [Gas_Monitor](./Projects/Gas_Monitor/) | Gas value and alarm on your phone |
+| [Smart_Parking](./Projects/Smart_Parking/) | Free parking slots on OLED and phone (needs the U8g2 library) |
+| [Smart_Dustbin](./Projects/Smart_Dustbin/) | How full the bin is, on your phone |
 | [Fire_Alert_Node](./Projects/Fire_Alert_Node/) | Fire alarm on your phone, with a Reset button |
 | [Water_Tank_Monitor](./Projects/Water_Tank_Monitor/) | Water level on your phone |

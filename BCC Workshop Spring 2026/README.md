@@ -23,11 +23,11 @@ Small, hands-on projects for Arduino Uno, ESP32 and ESP8266.
 | Fire and Gas Alarm | [Code](./Arduino-Uno/Fire_Gas_Alarm/) | [Code](./ESP32/Projects/Fire_Gas_Alarm/) | [Code](./ESP8266/Projects/Fire_Gas_Alarm/) |
 | Smart Traffic Light | [Code](./Arduino-Uno/Smart_Traffic_Light/) | [Code](./ESP32/Projects/Smart_Traffic_Light/) | [Code](./ESP8266/Projects/Smart_Traffic_Light/) |
 | Reaction Game | [Code](./Arduino-Uno/Reaction_Game/) | [Code](./ESP32/Projects/Reaction_Game/) | [Code](./ESP8266/Projects/Reaction_Game/) |
-| Gas Monitor (phone) | | [Code](./ESP32/Projects/Gas_Monitor/) | |
-| Smart Parking (phone) | | [Code](./ESP32/Projects/Smart_Parking/) | |
-| Smart Dustbin (phone) | | [Code](./ESP32/Projects/Smart_Dustbin/) | |
-| Fire Alert Node (phone) | | | [Code](./ESP8266/Projects/Fire_Alert_Node/) |
-| Water Tank Monitor (phone) | | | [Code](./ESP8266/Projects/Water_Tank_Monitor/) |
+| Gas Monitor (phone) | | [Code](./ESP32/Projects/Gas_Monitor/) | [Code](./ESP8266/Projects/Gas_Monitor/) |
+| Smart Parking (phone) | | [Code](./ESP32/Projects/Smart_Parking/) | [Code](./ESP8266/Projects/Smart_Parking/) |
+| Smart Dustbin (phone) | | [Code](./ESP32/Projects/Smart_Dustbin/) | [Code](./ESP8266/Projects/Smart_Dustbin/) |
+| Fire Alert Node (phone) | | [Code](./ESP32/Projects/Fire_Alert_Node/) | [Code](./ESP8266/Projects/Fire_Alert_Node/) |
+| Water Tank Monitor (phone) | | [Code](./ESP32/Projects/Water_Tank_Monitor/) | [Code](./ESP8266/Projects/Water_Tank_Monitor/) |
 
 Every project folder has the code and a README with a wiring picture, steps and small challenges. For all pins, see the [Arduino Uno](./Arduino-Uno/README.md), [ESP32](./ESP32/README.md) and [ESP8266](./ESP8266/README.md) pin tables.
 
@@ -88,7 +88,7 @@ The phone projects build this whole chain without internet. In a cloud system, t
 
 ## For mentors: running 10 projects at once
 
-This set fits the available kit: the five Arduino Uno projects, the three ESP32 phone projects and the two ESP8266 phone projects.
+This set fits the available kit: the five Arduino Uno projects, Gas Monitor, Smart Parking and Smart Dustbin on ESP32, and Fire Alert Node and Water Tank Monitor on ESP8266. If an ESP8266 has a problem, use one of the two spare ESP32 boards with the ESP32 version.
 
 | Item | Available | Used | Spare |
 | :--- | ---: | ---: | ---: |
