@@ -82,6 +82,7 @@ A comprehensive, open-source collection of beginner to advanced IoT projects, se
 | :--- | :--- | :--- |
 | [`BAIUST Workshop Fall-26 (CSE 19th)`](./BAIUST%20Workshop%20Fall-26%20(CSE%2019th)) | CSE 19th Batch, BAIUST | Structured two-part hands-on workshop curriculum:<br>• **Session 01**: ESP32 architecture onboarding, toolchains, digital input/output, and PWM control.<br>• **Session 02**: Analog sensors, threshold triggers, relays, actuators, and OLED display integration. |
 | [`BAIUST Workshop Spring-26`](./BAIUST%20Workshop%20Spring-26) | Engineering Students, BAIUST | Practical laboratory projects including:<br>• Basic GPIO Led Blink.<br>• Smart Proximity & Alert System (Ultrasonic + Buzzer + Multi-color LEDs).<br>• WaveMeter ultrasonic distance measuring system. |
+| [`BCC Workshop Spring 2026`](./BCC%20Workshop%20Spring%202026) | BAIUST Computer Club | IoT & Embedded System: Firmware to Cloud. Small projects with code and wiring:<br>• **Arduino Uno**: Parking Radar, Visitor Counter, Fire and Gas Alarm, Smart Traffic Light, Reaction Game.<br>• **ESP32**: basics, the same projects, and Gas Monitor, Smart Parking, Smart Dustbin with phone dashboards.<br>• **ESP8266**: basics, the same projects, and Fire Alert Node, Water Tank Monitor with phone dashboards. |
 
 ---
 
