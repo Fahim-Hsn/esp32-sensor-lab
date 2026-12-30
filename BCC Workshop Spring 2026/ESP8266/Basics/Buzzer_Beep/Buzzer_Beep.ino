@@ -9,8 +9,8 @@ void setup() {
 }
 
 void loop() {
-  tone(BUZZER_PIN, 2000);   // sound on (2000 = how high the sound is)
-  delay(200);
-  noTone(BUZZER_PIN);       // sound off
-  delay(800);
+  digitalWrite(BUZZER_PIN, HIGH);   // sound on
+  delay(500);
+  digitalWrite(BUZZER_PIN, LOW);    // sound off
+  delay(500);
 }

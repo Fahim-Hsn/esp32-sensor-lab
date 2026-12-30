@@ -34,7 +34,7 @@ Join all **GND** wires on the blue (-) line of the breadboard. Join all **3V3** 
 - Yellow LED
 - Green LED
 - HC-SR04 ultrasonic sensor
-- 2-leg buzzer
+- Active buzzer (TMB12A05)
 - 3 x 1K resistor
 - Breadboard and jumper wires
 - A wide container about 20 cm deep

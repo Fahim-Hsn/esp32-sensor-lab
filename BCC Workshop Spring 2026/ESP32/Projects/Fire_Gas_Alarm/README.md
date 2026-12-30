@@ -1,6 +1,6 @@
 # Fire and Gas Alarm
 
-A kitchen alarm with a different sound for fire and for gas.
+A kitchen alarm. Fire gives one long sound, gas gives short beeps.
 
 **Board:** ESP32
 
@@ -37,7 +37,7 @@ Join all **GND** wires on the blue (-) line of the breadboard. Join all **3V3** 
 ## Parts
 
 - ESP32
-- 2-leg buzzer
+- Active buzzer (TMB12A05)
 - MQ gas sensor
 - Flame sensor
 - Green LED
@@ -56,7 +56,7 @@ Join all **GND** wires on the blue (-) line of the breadboard. Join all **3V3** 
 
 ## What you will see
 
-After 20 seconds the green LED turns on. Gas gives a low sound, fire gives a high sound, and both turn on the red LED.
+After 20 seconds the green LED turns on. Gas gives short beeps, fire gives one long sound, and both turn on the red LED.
 
 > [!WARNING]
 > Only a mentor uses the lighter, at least 20 cm from the sensor. Keep paper and hand sanitizer away from the flame.

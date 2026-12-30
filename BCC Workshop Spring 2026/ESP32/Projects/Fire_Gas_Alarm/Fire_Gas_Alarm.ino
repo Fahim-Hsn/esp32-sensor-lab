@@ -1,5 +1,5 @@
 // Fire and Gas Alarm (ESP32)
-// A kitchen alarm with a different sound for fire and for gas.
+// A kitchen alarm. Fire gives one long sound, gas gives short beeps.
 // Wiring diagram: see README.md in this folder
 
 const int FLAME_PIN  = 32;
@@ -33,16 +33,18 @@ void loop() {
     Serial.println("FIRE!");
     digitalWrite(GREEN_LED, LOW);
     digitalWrite(RED_LED, HIGH);
-    tone(BUZZER_PIN, 2500);            // high sound
+    digitalWrite(BUZZER_PIN, HIGH);    // one long sound
   } else if (gas > cleanAir + 400) {   // much more gas than clean air
     Serial.println("GAS LEAK!");
     digitalWrite(GREEN_LED, LOW);
     digitalWrite(RED_LED, HIGH);
-    tone(BUZZER_PIN, 800);             // low sound
+    digitalWrite(BUZZER_PIN, HIGH);    // short beeps
+    delay(200);
+    digitalWrite(BUZZER_PIN, LOW);
   } else {
     digitalWrite(GREEN_LED, HIGH);     // all safe
     digitalWrite(RED_LED, LOW);
-    noTone(BUZZER_PIN);
+    digitalWrite(BUZZER_PIN, LOW);
   }
 
   delay(200);

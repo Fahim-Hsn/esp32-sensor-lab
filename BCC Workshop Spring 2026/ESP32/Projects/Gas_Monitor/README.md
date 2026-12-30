@@ -34,7 +34,7 @@ Join all **GND** wires on the blue (-) line of the breadboard.
 ## Parts
 
 - ESP32
-- 2-leg buzzer
+- Active buzzer (TMB12A05)
 - MQ gas sensor
 - Green LED
 - Red LED

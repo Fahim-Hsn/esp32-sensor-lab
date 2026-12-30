@@ -103,13 +103,13 @@ void loop() {
 
   if (percent >= 90) {
     digitalWrite(YELLOW_LED, HIGH);   // almost overflowing
-    tone(BUZZER_PIN, 2000);
+    digitalWrite(BUZZER_PIN, HIGH);
   } else if (percent <= 20) {
     digitalWrite(RED_LED, HIGH);      // almost empty
-    noTone(BUZZER_PIN);
+    digitalWrite(BUZZER_PIN, LOW);
   } else {
     digitalWrite(GREEN_LED, HIGH);    // good level
-    noTone(BUZZER_PIN);
+    digitalWrite(BUZZER_PIN, LOW);
   }
 
   delay(100);

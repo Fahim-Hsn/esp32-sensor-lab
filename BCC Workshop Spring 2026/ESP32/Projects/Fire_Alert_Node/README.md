@@ -29,7 +29,7 @@ Join all **GND** wires on the blue (-) line of the breadboard. Join all **3V3** 
 ## Parts
 
 - ESP32
-- 2-leg buzzer
+- Active buzzer (TMB12A05)
 - Flame sensor
 - Green LED
 - Red LED

@@ -36,7 +36,7 @@ Join all **GND** wires on the blue (-) line of the breadboard.
 - ESP8266 NodeMCU
 - Red LED
 - Green LED
-- 2-leg buzzer
+- Active buzzer (TMB12A05)
 - MQ gas sensor
 - 5 x 1K resistor
 - Breadboard and jumper wires

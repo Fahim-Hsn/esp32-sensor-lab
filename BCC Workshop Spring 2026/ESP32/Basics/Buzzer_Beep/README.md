@@ -20,7 +20,7 @@ Join all **GND** wires on the blue (-) line of the breadboard.
 ## Parts
 
 - ESP32
-- 2-leg buzzer
+- Active buzzer (TMB12A05)
 - Breadboard and jumper wires
 
 ## Steps
@@ -33,18 +33,20 @@ Join all **GND** wires on the blue (-) line of the breadboard.
 
 ## What you will see
 
-You hear a short beep every second.
+You hear a loud beep every second.
 
 ## How the code works
 
-- `tone(pin, 2000)` starts a sound.
-- `noTone(pin)` stops it.
+- This is an **active buzzer**. It makes its own sound, so it only needs power.
+- `HIGH` gives power: sound on. `LOW` stops the power: sound off.
+- It is the same code as LED Blink.
 
 ## Try it yourself
 
 1. Beep two times, then wait 2 seconds.
-2. Change 2000 to 500 or 4000 and listen.
+2. Make it beep faster by changing the two `delay` values.
 
 ## Not working?
 
-- **No sound:** turn the buzzer around. The long leg (+) goes to the signal pin.
+- **No sound:** turn the buzzer around. The long leg is +, and a + is printed on the buzzer. It goes to the signal pin.
+- **Weak sound:** use `digitalWrite`, not `tone()`. `tone()` is only for passive buzzers.

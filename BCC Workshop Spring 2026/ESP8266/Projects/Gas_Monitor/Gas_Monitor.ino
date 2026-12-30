@@ -66,11 +66,11 @@ void loop() {
   if (gas > cleanAir + 120) {
     digitalWrite(RED_LED, HIGH);
     digitalWrite(GREEN_LED, LOW);
-    tone(BUZZER_PIN, 2000);
+    digitalWrite(BUZZER_PIN, HIGH);
   } else {
     digitalWrite(RED_LED, LOW);
     digitalWrite(GREEN_LED, HIGH);
-    noTone(BUZZER_PIN);
+    digitalWrite(BUZZER_PIN, LOW);
   }
 
   delay(100);

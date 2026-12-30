@@ -38,9 +38,9 @@ float readDistance() {
 
 // Beep once, then wait
 void beep(int waitTime) {
-  tone(BUZZER_PIN, 2000);
+  digitalWrite(BUZZER_PIN, HIGH);
   delay(50);
-  noTone(BUZZER_PIN);
+  digitalWrite(BUZZER_PIN, LOW);
   delay(waitTime);
 }
 

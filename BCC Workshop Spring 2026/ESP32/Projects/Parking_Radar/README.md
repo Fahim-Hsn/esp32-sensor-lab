@@ -32,7 +32,7 @@ Join all **GND** wires on the blue (-) line of the breadboard. Join all **3V3** 
 ## Parts
 
 - ESP32
-- 2-leg buzzer
+- Active buzzer (TMB12A05)
 - HC-SR04 ultrasonic sensor
 - Green LED
 - Yellow LED

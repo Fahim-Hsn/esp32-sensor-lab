@@ -41,9 +41,9 @@ void loop() {
     digitalWrite(PLAYER2_LED, HIGH);
   }
 
-  tone(BUZZER_PIN, 2000);
+  digitalWrite(BUZZER_PIN, HIGH);
   delay(300);
-  noTone(BUZZER_PIN);
+  digitalWrite(BUZZER_PIN, LOW);
   delay(3000);
 
   // Turn everything off for the next round
