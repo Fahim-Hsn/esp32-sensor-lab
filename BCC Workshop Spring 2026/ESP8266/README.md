@@ -21,10 +21,10 @@ In the OLED projects (**Visitor_Counter**, **Smart_Parking**) the IR sensors use
 
 - LED: `pin -> 1K resistor -> long leg`, `short leg -> GND`
 - Buzzer: long leg to the pin, short leg to GND
-- IR, flame and OLED modules: VCC to **3V3**
+- Ultrasonic, IR, flame and OLED modules: VCC to **3V3**. The ultrasonic sensor then needs no resistors, but never connect it to 5V on this board.
 
 > [!WARNING]
-> Ultrasonic ECHO and gas AO can send 5V, but this board accepts only 3.3V. Always use this divider for them:
+> The gas sensor needs 5V (VIN), so its AO pin can send up to 5V. This board accepts only 3.3V. Always use this divider for gas AO:
 
 ```text
 SENSOR ---[1K]---+--- ESP PIN

@@ -10,13 +10,10 @@ Shows on your phone how full the dustbin is.
 
 | Part | Pin on the part | Connect to |
 | :--- | :--- | :--- |
-| Ultrasonic Sensor | VCC | **VIN (5V)** |
+| Ultrasonic Sensor | VCC | **3V3** |
 | Ultrasonic Sensor | TRIG | **D5** |
+| Ultrasonic Sensor | ECHO | **D18** |
 | Ultrasonic Sensor | GND | **GND** |
-| Ultrasonic Sensor | ECHO | Voltage Divider IN |
-| Voltage Divider | IN | Ultrasonic Sensor ECHO |
-| Voltage Divider | OUT | **D18** |
-| Voltage Divider | GND | **GND** |
 | Green LED | long leg (+), through a 1K resistor | **D25** |
 | Green LED | short leg (-) | **GND** |
 | Yellow LED | long leg (+), through a 1K resistor | **D26** |
@@ -24,11 +21,11 @@ Shows on your phone how full the dustbin is.
 | Red LED | long leg (+), through a 1K resistor | **D27** |
 | Red LED | short leg (-) | **GND** |
 
-Join all **GND** wires on the blue (-) line of the breadboard.
+Join all **GND** wires on the blue (-) line of the breadboard. Join all **3V3** wires on the red (+) line.
 
 > The board says **D5**, the code says **5**. It is the same pin.
 
-**Voltage divider:** this sensor can send 5V, but the ESP32 pin accepts only 3.3V. Three 1K resistors make it safe. Do not skip them.
+**Ultrasonic sensor:** connect VCC to **3V3**, not to VIN or 5V. With 3V3 the ECHO pin is safe for the board, so no resistors are needed.
 
 ## Parts
 
@@ -37,7 +34,7 @@ Join all **GND** wires on the blue (-) line of the breadboard.
 - Green LED
 - Yellow LED
 - Red LED
-- 6 x 1K resistor
+- 3 x 1K resistor
 - Breadboard and jumper wires
 - A box about 20 cm deep
 
@@ -70,5 +67,5 @@ Put the sensor on top of the box, looking down. Add crumpled paper: the percenta
 
 ## Not working?
 
-- **Distance is always 0:** check TRIG, ECHO, 5V and GND.
+- **Distance is always 0:** check TRIG, ECHO, 3V3 and GND.
 - **Strange numbers:** put the sensor in the middle, away from the walls of the box.

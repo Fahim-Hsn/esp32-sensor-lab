@@ -16,21 +16,16 @@ Shows the water level on your phone and warns before the tank overflows.
 | Yellow LED | short leg (-) | **GND** |
 | Green LED | long leg (+), through a 1K resistor | **D5** |
 | Green LED | short leg (-) | **GND** |
-| Ultrasonic Sensor | VCC | **VIN (5V)** |
+| Ultrasonic Sensor | VCC | **3V3** |
 | Ultrasonic Sensor | TRIG | **D0** |
+| Ultrasonic Sensor | ECHO | **D2** |
 | Ultrasonic Sensor | GND | **GND** |
-| Ultrasonic Sensor | ECHO | Voltage Divider IN |
-| Voltage Divider | IN | Ultrasonic Sensor ECHO |
-| Voltage Divider | OUT | **D2** |
-| Voltage Divider | GND | **GND** |
 | Buzzer | long leg (+) | **D1** |
 | Buzzer | short leg (-) | **GND** |
 
-Join all **GND** wires on the blue (-) line of the breadboard.
+Join all **GND** wires on the blue (-) line of the breadboard. Join all **3V3** wires on the red (+) line.
 
-**Voltage divider:** this sensor can send 5V, but the ESP8266 pin accepts only 3.3V. Three 1K resistors make it safe. Do not skip them.
-
-> On some NodeMCU boards VIN does not give 5V from USB. Then use the pin named **VU**.
+**Ultrasonic sensor:** connect VCC to **3V3**, not to VIN or 5V. With 3V3 the ECHO pin is safe for the board, so no resistors are needed.
 
 ## Parts
 
@@ -40,7 +35,7 @@ Join all **GND** wires on the blue (-) line of the breadboard.
 - Green LED
 - HC-SR04 ultrasonic sensor
 - 2-leg buzzer
-- 6 x 1K resistor
+- 3 x 1K resistor
 - Breadboard and jumper wires
 - A wide container about 20 cm deep
 
@@ -73,5 +68,5 @@ Start without water: move a book toward the sensor. Red (almost empty), then gre
 
 ## Not working?
 
-- **Distance is always 0:** check TRIG, ECHO, 5V and GND.
+- **Distance is always 0:** check TRIG, ECHO, 3V3 and GND.
 - **Strange numbers:** the container is too narrow. Use a wider one or a book.

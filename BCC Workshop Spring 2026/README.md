@@ -100,7 +100,7 @@ This set fits the available kit: the five Arduino Uno projects, Gas Monitor, Sma
 | 1.3 inch OLED | 2 | 2 | 0 |
 | 2-leg buzzer | 10 | 6 | 4 |
 | LED (12 red, 9 green, 6 yellow) | 30+ | 27 | 3+ |
-| 1K resistor | check | 36 | |
+| 1K resistor | check | 30 | |
 
 - With a 1K resistor, blue and white LEDs are very dim on ESP boards. Use red, yellow and green.
 - On ESP boards, prefer **active** buzzers (they sound when connected straight to 5V). A passive one can draw too much current from an ESP pin.
